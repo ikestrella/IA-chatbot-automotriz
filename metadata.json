@@ -1,0 +1,5 @@
+{
+  "name": "Autobot – Asistente de Mantenimiento Preventivo",
+  "description": "An AI-powered virtual assistant named Autobot, specializing in automotive mechanics and preventive engine maintenance. It helps users identify, prevent, and understand potential engine issues through a friendly and technical conversation.",
+  "requestFramePermissions": []
+}
